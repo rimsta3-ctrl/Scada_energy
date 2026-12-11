@@ -1,0 +1,6 @@
+jeu de descripteurs,nb descripteurs,MAPE ΔEa %,MAE ΔEa (kWh),entraînement (s)
+"Réduction : ΔEa seul, sans calendrier",9,8.032960271789632,1.7197056198531941,1.795747995376587
+Réduction : ΔEa seul + calendrier,16,7.732138384909389,1.6906878739593636,3.8355960845947266
+Réduction : 4 grandeurs sans calendrier,36,8.322217738324227,1.7961080612849647,4.561868190765381
+Référence : 4 grandeurs + 7 calendaires (11 variables),43,7.875267989815199,1.714412490284996,7.339906692504883
+"Augmentation : + retards 2 j, 3 j et 14 j",55,7.876792615309368,1.703483165416243,7.860522747039795

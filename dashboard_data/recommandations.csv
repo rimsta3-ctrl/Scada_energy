@@ -1,0 +1,7 @@
+action,constat,gain estimé (DT/an)
+Réduire la puissance souscrite de 600 à 390 kVA (lettre avant l'échéance du contrat),pointe max des 12 derniers mois 352 kVA  pointe prévue 296 kVA ; dépassements payés sur 12 mois : 0 DT TTC,14994.0
+"Compenser l'énergie réactive (batterie de condensateurs) pour viser cos φ = 0,98",cos φ mensuel moyen 0.98 ; environ 0 kvar moyens à compenser,1838.5659999999953
+"Réduire de 20 % la consommation hors occupation (veille des postes, éclairage, CVC programmée, serveurs)",397 968 kWh/an hors occupation  soit 62 % de la consommation,33436.77473503928
+Passer au tarif postes horaires,sur 12 mois : uniforme 264 847 DT  postes horaires 259 864 DT,4982.208000000013
+"Écrêter les pointes : décaler ou pré-refroidir avant 10 h, délester les charges non prioritaires",0 jours de test où la pointe prévue (LightGBM) dépasse 90 % des 600 kVA souscrits,
+Utiliser LightGBM pour anticiper la facture et les alertes (tableau de bord),"MAPE global 9.7 %, ΔFacture -0.65 % sur le test",
