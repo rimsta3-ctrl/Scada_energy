@@ -1,0 +1,7 @@
+action,constat,gain estimé (DT/an)
+Garder 600 kVA et écrêter les pointes (dépassements moins chers qu'une hausse),pointe max des 12 derniers mois 632 kVA  pointe prévue 459 kVA ; dépassements payés sur 12 mois : 1 090 DT TTC,0.0
+"Compenser l'énergie réactive (batterie de condensateurs) pour viser cos φ = 0,98",cos φ mensuel moyen 0.93 ; environ 29 kvar moyens à compenser,13070.819000000003
+"Réduire de 20 % la consommation hors occupation (veille des postes, éclairage, CVC programmée, serveurs)",812 986 kWh/an hors occupation  soit 52 % de la consommation,61568.7480552689
+Rester au tarif uniforme,sur 12 mois : uniforme 589 663 DT  postes horaires 599 379 DT,0.0
+"Écrêter les pointes : décaler ou pré-refroidir avant 10 h, délester les charges non prioritaires",0 jours de test où la pointe prévue (LightGBM) dépasse 90 % des 600 kVA souscrits,
+Utiliser LightGBM pour anticiper la facture et les alertes (tableau de bord),"MAPE global 2.4 %, ΔFacture +0.01 % sur le test",

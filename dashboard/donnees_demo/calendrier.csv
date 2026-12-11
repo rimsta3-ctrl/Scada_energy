@@ -1,0 +1,488 @@
+jour,type_jour
+2024-09-01,week-end
+2024-09-02,semaine d'études
+2024-09-03,semaine d'études
+2024-09-04,semaine d'études
+2024-09-05,semaine d'études
+2024-09-06,semaine d'études
+2024-09-07,week-end
+2024-09-08,week-end
+2024-09-09,semaine d'études
+2024-09-10,semaine d'études
+2024-09-11,semaine d'études
+2024-09-12,semaine d'études
+2024-09-13,semaine d'études
+2024-09-14,week-end
+2024-09-15,week-end
+2024-09-16,semaine d'études
+2024-09-17,semaine d'études
+2024-09-18,semaine d'études
+2024-09-19,semaine d'études
+2024-09-20,semaine d'études
+2024-09-21,week-end
+2024-09-22,week-end
+2024-09-23,semaine d'études
+2024-09-24,semaine d'études
+2024-09-25,semaine d'études
+2024-09-26,semaine d'études
+2024-09-27,semaine d'études
+2024-09-28,week-end
+2024-09-29,week-end
+2024-09-30,semaine d'études
+2024-10-01,semaine d'études
+2024-10-02,semaine d'études
+2024-10-03,semaine d'études
+2024-10-04,semaine d'études
+2024-10-05,week-end
+2024-10-06,week-end
+2024-10-07,semaine d'études
+2024-10-08,semaine d'études
+2024-10-09,semaine d'études
+2024-10-10,semaine d'études
+2024-10-11,semaine d'études
+2024-10-12,week-end
+2024-10-13,week-end
+2024-10-14,semaine d'études
+2024-10-15,férié / pont
+2024-10-16,semaine d'études
+2024-10-17,semaine d'études
+2024-10-18,semaine d'études
+2024-10-19,week-end
+2024-10-20,week-end
+2024-10-21,semaine d'études
+2024-10-22,semaine d'études
+2024-10-23,semaine d'études
+2024-10-24,semaine d'études
+2024-10-25,semaine d'études
+2024-10-26,week-end
+2024-10-27,week-end
+2024-10-28,semaine d'études
+2024-10-29,semaine d'études
+2024-10-30,semaine d'études
+2024-10-31,semaine d'études
+2024-11-01,semaine d'études
+2024-11-02,week-end
+2024-11-03,week-end
+2024-11-04,semaine d'études
+2024-11-05,semaine d'études
+2024-11-06,semaine d'études
+2024-11-07,semaine d'études
+2024-11-08,semaine d'études
+2024-11-09,week-end
+2024-11-10,week-end
+2024-11-11,semaine d'études
+2024-11-12,semaine d'études
+2024-11-13,semaine d'études
+2024-11-14,semaine d'études
+2024-11-15,semaine d'études
+2024-11-16,week-end
+2024-11-17,week-end
+2024-11-18,semaine d'études
+2024-11-19,semaine d'études
+2024-11-20,semaine d'études
+2024-11-21,semaine d'études
+2024-11-22,semaine d'études
+2024-11-23,week-end
+2024-11-24,week-end
+2024-11-25,semaine d'études
+2024-11-26,semaine d'études
+2024-11-27,semaine d'études
+2024-11-28,semaine d'études
+2024-11-29,semaine d'études
+2024-11-30,week-end
+2024-12-01,week-end
+2024-12-02,semaine d'études
+2024-12-03,semaine d'études
+2024-12-04,semaine d'études
+2024-12-05,semaine d'études
+2024-12-06,semaine d'études
+2024-12-07,week-end
+2024-12-08,week-end
+2024-12-09,semaine d'études
+2024-12-10,semaine d'études
+2024-12-11,semaine d'études
+2024-12-12,semaine d'études
+2024-12-13,semaine d'études
+2024-12-14,week-end
+2024-12-15,week-end
+2024-12-16,semaine d'études
+2024-12-17,férié / pont
+2024-12-18,semaine d'études
+2024-12-19,semaine d'études
+2024-12-20,semaine d'études
+2024-12-21,vacances
+2024-12-22,vacances
+2024-12-23,vacances
+2024-12-24,vacances
+2024-12-25,vacances
+2024-12-26,vacances
+2024-12-27,vacances
+2024-12-28,vacances
+2024-12-29,vacances
+2024-12-30,vacances
+2024-12-31,vacances
+2025-01-01,férié / pont
+2025-01-02,vacances
+2025-01-03,vacances
+2025-01-04,vacances
+2025-01-05,vacances
+2025-01-06,semaine d'études
+2025-01-07,semaine d'études
+2025-01-08,semaine d'études
+2025-01-09,semaine d'études
+2025-01-10,semaine d'études
+2025-01-11,week-end
+2025-01-12,week-end
+2025-01-13,semaine d'études
+2025-01-14,semaine d'études
+2025-01-15,semaine d'études
+2025-01-16,semaine d'études
+2025-01-17,semaine d'études
+2025-01-18,week-end
+2025-01-19,week-end
+2025-01-20,semaine d'études
+2025-01-21,semaine d'études
+2025-01-22,semaine d'études
+2025-01-23,semaine d'études
+2025-01-24,semaine d'études
+2025-01-25,week-end
+2025-01-26,week-end
+2025-01-27,semaine d'études
+2025-01-28,semaine d'études
+2025-01-29,semaine d'études
+2025-01-30,semaine d'études
+2025-01-31,semaine d'études
+2025-02-01,week-end
+2025-02-02,week-end
+2025-02-03,semaine d'études
+2025-02-04,semaine d'études
+2025-02-05,semaine d'études
+2025-02-06,semaine d'études
+2025-02-07,semaine d'études
+2025-02-08,week-end
+2025-02-09,week-end
+2025-02-10,semaine d'études
+2025-02-11,semaine d'études
+2025-02-12,semaine d'études
+2025-02-13,semaine d'études
+2025-02-14,semaine d'études
+2025-02-15,week-end
+2025-02-16,week-end
+2025-02-17,semaine d'études
+2025-02-18,semaine d'études
+2025-02-19,semaine d'études
+2025-02-20,semaine d'études
+2025-02-21,semaine d'études
+2025-02-22,week-end
+2025-02-23,week-end
+2025-02-24,semaine d'études
+2025-02-25,semaine d'études
+2025-02-26,semaine d'études
+2025-02-27,semaine d'études
+2025-02-28,semaine d'études
+2025-03-01,week-end
+2025-03-02,week-end
+2025-03-03,semaine d'études
+2025-03-04,semaine d'études
+2025-03-05,semaine d'études
+2025-03-06,semaine d'études
+2025-03-07,semaine d'études
+2025-03-08,week-end
+2025-03-09,week-end
+2025-03-10,semaine d'études
+2025-03-11,semaine d'études
+2025-03-12,semaine d'études
+2025-03-13,semaine d'études
+2025-03-14,semaine d'études
+2025-03-15,vacances
+2025-03-16,vacances
+2025-03-17,vacances
+2025-03-18,vacances
+2025-03-19,vacances
+2025-03-20,férié / pont
+2025-03-21,vacances
+2025-03-22,vacances
+2025-03-23,vacances
+2025-03-24,vacances
+2025-03-25,vacances
+2025-03-26,vacances
+2025-03-27,vacances
+2025-03-28,vacances
+2025-03-29,vacances
+2025-03-30,vacances
+2025-03-31,semaine d'études
+2025-04-01,semaine d'études
+2025-04-02,semaine d'études
+2025-04-03,semaine d'études
+2025-04-04,semaine d'études
+2025-04-05,week-end
+2025-04-06,week-end
+2025-04-07,semaine d'études
+2025-04-08,semaine d'études
+2025-04-09,férié / pont
+2025-04-10,semaine d'études
+2025-04-11,semaine d'études
+2025-04-12,week-end
+2025-04-13,week-end
+2025-04-14,semaine d'études
+2025-04-15,semaine d'études
+2025-04-16,semaine d'études
+2025-04-17,semaine d'études
+2025-04-18,semaine d'études
+2025-04-19,week-end
+2025-04-20,week-end
+2025-04-21,semaine d'études
+2025-04-22,semaine d'études
+2025-04-23,semaine d'études
+2025-04-24,semaine d'études
+2025-04-25,semaine d'études
+2025-04-26,week-end
+2025-04-27,week-end
+2025-04-28,semaine d'études
+2025-04-29,semaine d'études
+2025-04-30,semaine d'études
+2025-05-01,férié / pont
+2025-05-02,semaine d'études
+2025-05-03,week-end
+2025-05-04,week-end
+2025-05-05,semaine d'études
+2025-05-06,semaine d'études
+2025-05-07,semaine d'études
+2025-05-08,semaine d'études
+2025-05-09,semaine d'études
+2025-05-10,week-end
+2025-05-11,week-end
+2025-05-12,semaine d'études
+2025-05-13,semaine d'études
+2025-05-14,semaine d'études
+2025-05-15,semaine d'études
+2025-05-16,semaine d'études
+2025-05-17,week-end
+2025-05-18,week-end
+2025-05-19,semaine d'études
+2025-05-20,semaine d'études
+2025-05-21,semaine d'études
+2025-05-22,semaine d'études
+2025-05-23,semaine d'études
+2025-05-24,week-end
+2025-05-25,week-end
+2025-05-26,semaine d'études
+2025-05-27,semaine d'études
+2025-05-28,semaine d'études
+2025-05-29,semaine d'études
+2025-05-30,semaine d'études
+2025-05-31,week-end
+2025-06-01,week-end
+2025-06-02,semaine d'études
+2025-06-03,semaine d'études
+2025-06-04,semaine d'études
+2025-06-05,semaine d'études
+2025-06-06,semaine d'études
+2025-06-07,week-end
+2025-06-08,week-end
+2025-06-09,semaine d'études
+2025-06-10,semaine d'études
+2025-06-11,semaine d'études
+2025-06-12,semaine d'études
+2025-06-13,semaine d'études
+2025-06-14,week-end
+2025-06-15,week-end
+2025-06-16,semaine d'études
+2025-06-17,semaine d'études
+2025-06-18,semaine d'études
+2025-06-19,semaine d'études
+2025-06-20,semaine d'études
+2025-06-21,week-end
+2025-06-22,week-end
+2025-06-23,semaine d'études
+2025-06-24,semaine d'études
+2025-06-25,semaine d'études
+2025-06-26,semaine d'études
+2025-06-27,semaine d'études
+2025-06-28,week-end
+2025-06-29,week-end
+2025-06-30,semaine d'études
+2025-07-01,semaine d'études
+2025-07-02,semaine d'études
+2025-07-03,semaine d'études
+2025-07-04,semaine d'études
+2025-07-05,vacances
+2025-07-06,vacances
+2025-07-07,vacances
+2025-07-08,vacances
+2025-07-09,vacances
+2025-07-10,vacances
+2025-07-11,vacances
+2025-07-12,vacances
+2025-07-13,vacances
+2025-07-14,vacances
+2025-07-15,vacances
+2025-07-16,vacances
+2025-07-17,vacances
+2025-07-18,vacances
+2025-07-19,vacances
+2025-07-20,vacances
+2025-07-21,vacances
+2025-07-22,vacances
+2025-07-23,vacances
+2025-07-24,vacances
+2025-07-25,férié / pont
+2025-07-26,week-end
+2025-07-27,week-end
+2025-07-28,semaine d'études
+2025-07-29,semaine d'études
+2025-07-30,vacances
+2025-07-31,vacances
+2025-08-01,vacances
+2025-08-02,vacances
+2025-08-03,vacances
+2025-08-04,vacances
+2025-08-05,vacances
+2025-08-06,vacances
+2025-08-07,semaine d'études
+2025-08-08,semaine d'études
+2025-08-09,week-end
+2025-08-10,week-end
+2025-08-11,semaine d'études
+2025-08-12,semaine d'études
+2025-08-13,férié / pont
+2025-08-14,vacances
+2025-08-15,vacances
+2025-08-16,vacances
+2025-08-17,vacances
+2025-08-18,vacances
+2025-08-19,vacances
+2025-08-20,vacances
+2025-08-21,vacances
+2025-08-22,vacances
+2025-08-23,vacances
+2025-08-24,vacances
+2025-08-25,vacances
+2025-08-26,vacances
+2025-08-27,vacances
+2025-08-28,vacances
+2025-08-29,vacances
+2025-08-30,vacances
+2025-08-31,vacances
+2025-09-01,vacances
+2025-09-02,vacances
+2025-09-03,vacances
+2025-09-04,vacances
+2025-09-05,vacances
+2025-09-06,vacances
+2025-09-07,vacances
+2025-09-08,vacances
+2025-09-09,vacances
+2025-09-10,vacances
+2025-09-11,vacances
+2025-09-12,vacances
+2025-09-13,vacances
+2025-09-14,vacances
+2025-09-15,semaine d'études
+2025-09-16,semaine d'études
+2025-09-17,semaine d'études
+2025-09-18,semaine d'études
+2025-09-19,semaine d'études
+2025-09-20,week-end
+2025-09-21,week-end
+2025-09-22,semaine d'études
+2025-09-23,semaine d'études
+2025-09-24,semaine d'études
+2025-09-25,semaine d'études
+2025-09-26,semaine d'études
+2025-09-27,week-end
+2025-09-28,week-end
+2025-09-29,semaine d'études
+2025-09-30,semaine d'études
+2025-10-01,semaine d'études
+2025-10-02,semaine d'études
+2025-10-03,semaine d'études
+2025-10-04,week-end
+2025-10-05,week-end
+2025-10-06,semaine d'études
+2025-10-07,semaine d'études
+2025-10-08,semaine d'études
+2025-10-09,semaine d'études
+2025-10-10,semaine d'études
+2025-10-11,week-end
+2025-10-12,week-end
+2025-10-13,semaine d'études
+2025-10-14,semaine d'études
+2025-10-15,férié / pont
+2025-10-16,semaine d'études
+2025-10-17,semaine d'études
+2025-10-18,week-end
+2025-10-19,week-end
+2025-10-20,semaine d'études
+2025-10-21,semaine d'études
+2025-10-22,semaine d'études
+2025-10-23,semaine d'études
+2025-10-24,semaine d'études
+2025-10-25,week-end
+2025-10-26,week-end
+2025-10-27,semaine d'études
+2025-10-28,semaine d'études
+2025-10-29,semaine d'études
+2025-10-30,semaine d'études
+2025-10-31,semaine d'études
+2025-11-01,week-end
+2025-11-02,week-end
+2025-11-03,semaine d'études
+2025-11-04,semaine d'études
+2025-11-05,semaine d'études
+2025-11-06,semaine d'études
+2025-11-07,semaine d'études
+2025-11-08,week-end
+2025-11-09,week-end
+2025-11-10,semaine d'études
+2025-11-11,semaine d'études
+2025-11-12,semaine d'études
+2025-11-13,semaine d'études
+2025-11-14,semaine d'études
+2025-11-15,week-end
+2025-11-16,week-end
+2025-11-17,semaine d'études
+2025-11-18,semaine d'études
+2025-11-19,semaine d'études
+2025-11-20,semaine d'études
+2025-11-21,semaine d'études
+2025-11-22,week-end
+2025-11-23,week-end
+2025-11-24,semaine d'études
+2025-11-25,semaine d'études
+2025-11-26,semaine d'études
+2025-11-27,semaine d'études
+2025-11-28,semaine d'études
+2025-11-29,week-end
+2025-11-30,week-end
+2025-12-01,semaine d'études
+2025-12-02,semaine d'études
+2025-12-03,semaine d'études
+2025-12-04,semaine d'études
+2025-12-05,semaine d'études
+2025-12-06,week-end
+2025-12-07,week-end
+2025-12-08,semaine d'études
+2025-12-09,semaine d'études
+2025-12-10,semaine d'études
+2025-12-11,semaine d'études
+2025-12-12,semaine d'études
+2025-12-13,week-end
+2025-12-14,week-end
+2025-12-15,semaine d'études
+2025-12-16,semaine d'études
+2025-12-17,férié / pont
+2025-12-18,semaine d'études
+2025-12-19,semaine d'études
+2025-12-20,vacances
+2025-12-21,vacances
+2025-12-22,vacances
+2025-12-23,vacances
+2025-12-24,vacances
+2025-12-25,vacances
+2025-12-26,vacances
+2025-12-27,vacances
+2025-12-28,vacances
+2025-12-29,vacances
+2025-12-30,vacances
+2025-12-31,vacances

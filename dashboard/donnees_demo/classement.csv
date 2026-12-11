@@ -1,0 +1,15 @@
+,rang final,famille,MAPE global %,PDE %,|ΔFacture %|,RMSE ΔEa (kWh),MAE ΔEa (kWh),R² moyen,paramètres,entraînement (s),score
+LightGBM,1,Machine learning,2.0,3.0,1.0,2.0,2.0,1.0,4.0,4.0,2.142857142857143
+Random Forest,2,Machine learning,1.0,4.0,2.0,1.0,1.0,2.0,14.0,7.0,3.0714285714285716
+SVR,3,Machine learning,3.0,2.0,4.0,3.0,3.0,4.0,13.0,3.0,3.857142857142857
+XGBoost,4,Machine learning,4.0,5.0,3.0,4.0,4.0,3.0,11.0,6.0,4.5
+SARIMAX,5,Statistique,5.0,1.0,7.0,5.0,5.0,5.0,3.0,9.0,4.857142857142857
+Persistance t-672,6,Référence,6.0,9.0,10.0,9.0,6.0,8.0,1.0,1.0,7.0
+Transformer,7,Transformer / hybride,7.0,6.0,9.0,6.0,7.0,6.0,12.0,13.0,7.642857142857143
+Bi-LSTM,8,DL récurrent,9.0,7.0,11.0,7.0,8.0,7.0,7.0,10.0,8.214285714285714
+CNN-LSTM,9,Transformer / hybride,12.0,8.0,6.0,11.0,10.0,10.0,8.0,8.0,9.285714285714286
+LSTM,10,DL récurrent,8.0,10.0,12.0,8.0,9.0,9.0,6.0,12.0,9.285714285714286
+Persistance t-96,11,Référence,11.0,14.0,8.0,14.0,12.0,14.0,1.0,1.0,10.571428571428571
+CNN-1D,12,DL convolutif,13.0,12.0,5.0,12.0,13.0,12.0,10.0,5.0,10.642857142857142
+GRU,13,DL récurrent,10.0,11.0,14.0,10.0,11.0,11.0,5.0,11.0,10.714285714285714
+ResNet-1D/TCN,14,DL convolutif,14.0,13.0,13.0,13.0,14.0,13.0,9.0,14.0,13.071428571428571

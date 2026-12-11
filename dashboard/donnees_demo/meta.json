@@ -1,0 +1,48 @@
+{
+ "serie": "ECOLE",
+ "compteurs_ecole": [
+  "TGBT_TR1",
+  "TGBT_TR2"
+ ],
+ "souscrite_kva": 600.0,
+ "souscriptions_postes_kw": {
+  "pointe_hiver": 230.0,
+  "pointe_ete": 600.0,
+  "jour": 650.0,
+  "soir": 160.0
+ },
+ "debut_test": "2025-10-01 00:15:00",
+ "debut_validation": "2025-09-07 06:00:00",
+ "fin": "2025-12-31 23:45:00",
+ "meilleur_modele": "LightGBM",
+ "meteo": false,
+ "rapide": true,
+ "vacances": [
+  [
+   "2024-12-21",
+   "2025-01-05"
+  ],
+  [
+   "2025-03-15",
+   "2025-03-30"
+  ],
+  [
+   "2025-07-05",
+   "2025-07-24"
+  ],
+  [
+   "2025-07-30",
+   "2025-08-06"
+  ],
+  [
+   "2025-08-14",
+   "2025-09-14"
+  ],
+  [
+   "2025-12-20",
+   "2025-12-31"
+  ]
+ ],
+ "genere_le": "2026-12-11T00:53",
+ "donnees": "fictives (test)"
+}

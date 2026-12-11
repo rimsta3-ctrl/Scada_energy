@@ -1,0 +1,3 @@
+Décompressez ici le fichier dashboard_data.zip exporté par le notebook Kaggle
+(onglet Output). Le dossier doit contenir meta.json, compteurs_15min.parquet, predictions_test.parquet, etc.
+Tant que ce dossier est vide, le tableau de bord affiche les données de démonstration (fictives) de donnees_demo/.
