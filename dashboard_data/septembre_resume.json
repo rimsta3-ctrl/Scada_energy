@@ -1,0 +1,62 @@
+{
+ "facture_steg": 38881.993,
+ "kwh_steg": 101065,
+ "facture_sinert": 37148.308,
+ "kwh_sinert": 96102.59992218018,
+ "meilleur_t1": "LightGBM",
+ "methode_m1": "LightGBM calendrier",
+ "facteur_tendance_2026": 0.884830825820036,
+ "test_2025": {
+  "LightGBM calendrier": {
+   "MAPE global %": 26.952,
+   "MAPE ΔEa %": 19.273,
+   "PDE %": 24.494,
+   "énergie prévue (kWh)": 78024.446,
+   "écart énergie %": -11.81,
+   "facture prévue (DT)": 30427.162,
+   "écart facture %": -10.165,
+   "pointe prévue (kVA)": 227.739
+  },
+  "LightGBM calendrier + an passé": {
+   "MAPE global %": 29.293,
+   "MAPE ΔEa %": 24.099,
+   "PDE %": 30.529,
+   "énergie prévue (kWh)": 66734.512,
+   "écart énergie %": -24.571,
+   "facture prévue (DT)": 26425.96,
+   "écart facture %": -21.979,
+   "pointe prévue (kVA)": 163.406
+  },
+  "LightGBM + tendance": {
+   "MAPE global %": 32.49,
+   "MAPE ΔEa %": 20.452,
+   "PDE %": 20.253,
+   "énergie prévue (kWh)": 96046.978,
+   "écart énergie %": 8.56,
+   "facture prévue (DT)": 36629.974,
+   "écart facture %": 8.148,
+   "pointe prévue (kVA)": 280.344
+  },
+  "Année précédente (52 sem.)": {
+   "MAPE global %": 32.709,
+   "MAPE ΔEa %": 24.875,
+   "PDE %": 23.655,
+   "énergie prévue (kWh)": 73738.5,
+   "écart énergie %": -16.655,
+   "facture prévue (DT)": 28824.394,
+   "écart facture %": -14.897,
+   "pointe prévue (kVA)": 300.65
+  },
+  "Profil type (12 mois)": {
+   "MAPE global %": 41.945,
+   "MAPE ΔEa %": 38.288,
+   "PDE %": 49.423,
+   "énergie prévue (kWh)": 51606.729,
+   "écart énergie %": -41.67,
+   "facture prévue (DT)": 21156.271,
+   "écart facture %": -37.537,
+   "pointe prévue (kVA)": 104.0
+  }
+ },
+ "kwh_sept_2025": 88473.30003929138
+}
