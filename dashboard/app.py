@@ -56,7 +56,12 @@ def charger(dossier: str):
             "metriques": lire("metriques.csv", index_col=0), "classement": lire("classement.csv", index_col=0),
             "delta": lire("delta_facture.csv", index_col=0), "parametres": lire("parametres.csv", index_col=0),
             "mape_compteurs": lire("mape_compteurs.csv", index_col=0), "descripteurs": lire("descripteurs.csv", index_col=0),
-            "recommandations": lire("recommandations.csv")}
+            "recommandations": lire("recommandations.csv"),
+            "prev_sept": (pd.read_parquet(d / "prevision_septembre.parquet").assign(horodatage=lambda x: pd.to_datetime(x["horodatage"]))
+                          if (d / "prevision_septembre.parquet").exists() else pd.DataFrame()),
+            "sept_modeles": lire("septembre_modeles.csv", index_col=0),
+            "sept_resume": (json.loads((d / "septembre_resume.json").read_text(encoding="utf-8"))
+                            if (d / "septembre_resume.json").exists() else {})}
 
 
 if not (DOSSIER / "meta.json").exists():
@@ -95,7 +100,7 @@ if "fictive" in META.get("donnees", ""):
 else:
     st.sidebar.success("Données SInERT réelles")
 MODULE = st.sidebar.radio("Module", ["1 · Analyse historique", "2 · Arène de benchmarking IA",
-                                     "3 · Module financier", "4 · Système d'alerte"])
+                                     "3 · Module financier", "4 · Système d'alerte", "5 · Prévision de septembre"])
 st.sidebar.divider()
 SOUSCRITE = st.sidebar.number_input("Puissance souscrite (kVA)", 100.0, 2000.0, float(META.get("souscrite_kva", 600)), 10.0)
 TARIF = st.sidebar.selectbox("Tarif STEG", ["uniforme", "postes_horaires"],
@@ -441,6 +446,84 @@ def module_alertes():
         fig.update_yaxes(range=[0.7, 1.0])
         graphe(fig, 380)
 
+# =============================================================================================
+# Module 5 — Prévision du mois de septembre (phase 6 du notebook)
+# =============================================================================================
+def module_septembre():
+    st.header("5 · Prévision du mois de septembre 2026")
+    P, R = D["prev_sept"], D["sept_resume"]
+    if P.empty or not R:
+        st.info("Relancez le notebook jusqu'à la phase 6, puis copiez `prevision_septembre.parquet`, "
+                "`septembre_modeles.csv` et `septembre_resume.json` dans `dashboard/donnees/`.")
+        return
+    st.caption("Deux horizons de prévision : **t+1** — chaque quart d'heure prévu à partir des 7 jours réels qui le précèdent "
+               "(le benchmark) ; **M+1** — tout le mois prévu le 31 août, sans aucune mesure de septembre (le budget).")
+    fr = lambda x: f"{x:,.0f}".replace(",", " ")
+    series = {n: g.set_index("horodatage")[PHYS].sort_index() for n, g in P.groupby("serie", sort=False)}
+    reel_nom = next(n for n in series if n.startswith("Réel"))
+    kw = dict(souscrite_kva=SOUSCRITE) if TARIF == "uniforme" else dict(souscriptions_kw=META.get("souscriptions_postes_kw"))
+    fact = {n: float(ts.factures_par_mois(s, TARIF, couverture_min=0.5, **kw)["Net à payer"].iloc[0]) for n, s in series.items()}
+
+    k = st.columns(len(series) + 1)
+    k[0].metric("Facture STEG réelle", f"{fr(R['facture_steg'])} DT", f"{fr(R['kwh_steg'])} kWh facturés", delta_color="off")
+    for col, (n, v) in zip(k[1:], fact.items()):
+        ecart = None if n == reel_nom else f"{(v / fact[reel_nom] - 1) * 100:+.1f} % / mesure"
+        col.metric(n, f"{fr(v)} DT", ecart or f"{fr(series[n]['kwh'].sum())} kWh mesurés", delta_color="off")
+    e_reel = series[reel_nom]["kwh"].sum()
+    st.caption(f"Factures recalculées au tarif **{TARIF.replace('_', ' ')}** (barre latérale). La facture STEG correspond au tarif "
+               f"uniforme et à 600 kVA. Mesure SInERT : {fr(e_reel)} kWh, soit {(e_reel / R['kwh_steg'] - 1) * 100:+.1f} % "
+               f"par rapport aux kWh facturés par la STEG.")
+
+    jour = lambda s: s["kwh"].groupby((s.index - PAS).normalize()).sum()
+    a, b = st.columns([2, 1])
+    with a:
+        dj = pd.DataFrame({n: jour(s) for n, s in series.items()})
+        fig = px.line(dj, title="Énergie par jour en septembre 2026 (kWh)", labels={"value": "kWh", "index": "jour", "variable": ""})
+        for tr in fig.data:
+            if tr.name.startswith("Réel"):
+                tr.update(line=dict(color="black", width=3))
+            elif tr.name.startswith("M+1"):
+                tr.update(line=dict(dash="dash"))
+        graphe(fig, 400)
+    with b:
+        fb = pd.Series({"Facture STEG": R["facture_steg"], **fact})
+        fig = px.bar(fb[::-1], orientation="h", title="Facture de septembre (DT TTC)", text_auto=",.0f",
+                     labels={"value": "DT", "index": ""})
+        fig.update_layout(showlegend=False)
+        graphe(fig, 400)
+
+    st.subheader("Courbe au quart d'heure")
+    c1, c2 = st.columns([1, 3])
+    deb, fin = min(s.index.min() for s in series.values()), max(s.index.max() for s in series.values())
+    choix = c1.multiselect("Séries", list(series), default=list(series)[:3])
+    g = c1.selectbox("Grandeur", PHYS, format_func=lambda c: NOMS.get(c, c), key="g_sept")
+    periode = c1.date_input("Fenêtre", (pd.Timestamp("2026-09-07").date(), pd.Timestamp("2026-09-13").date()),
+                            min_value=deb.date(), max_value=fin.date(), key="p_sept")
+    if isinstance(periode, tuple) and len(periode) == 2:
+        t0, t1 = pd.Timestamp(periode[0]), pd.Timestamp(periode[1]) + pd.Timedelta(days=1)
+        courbe = pd.DataFrame({n: series[n][g].loc[t0:t1] for n in choix})
+        with c2:
+            graphe(px.line(courbe, title=f"{NOMS.get(g, g)} — {periode[0]:%d/%m} → {periode[1]:%d/%m}",
+                           labels={"value": {"kwh": "kWh", "kvarh": "kvarh", "kw_max": "kW", "kva_max": "kVA"}[g], "index": "", "variable": ""}), 380)
+
+    M = D["sept_modeles"]
+    if not M.empty:
+        st.subheader("Quel modèle prévoit le mieux septembre ?")
+        cols = ["MAPE global %", "MAPE ΔEa %", "PDE %", "écart énergie %", "facture prévue (DT)", "écart facture %", "pointe prévue (kVA)"]
+        a, b = st.columns(2)
+        with a:
+            st.markdown("**Au fil du mois (t+1) — les 14 modèles du benchmark**")
+            tableau(M[M["horizon"].str.startswith("t+1")][["rang"] + cols].round(2))
+        with b:
+            st.markdown("**Un mois à l'avance (M+1) — méthode choisie sur septembre 2025**")
+            tableau(M[M["horizon"].str.startswith("M+1")][["rang"] + cols].round(2))
+        hausse = (R["kwh_sinert"] / R["kwh_sept_2025"] - 1) * 100 if R.get("kwh_sept_2025") else float("nan")
+        st.info(f"**{R['meilleur_t1']}** est le meilleur au fil du mois : plus faible erreur globale sur les 4 grandeurs. "
+                f"Un mois à l'avance, la méthode **{R['methode_m1']}** a été retenue d'après septembre 2025, avant de regarder 2026. "
+                f"Elle sous-estime septembre 2026, qui a consommé {hausse:.1f} % de plus que septembre 2025 : "
+                "sans météo, le calendrier seul ne peut pas anticiper cette hausse.")
+
 
 {"1 · Analyse historique": module_historique, "2 · Arène de benchmarking IA": module_arene,
- "3 · Module financier": module_financier, "4 · Système d'alerte": module_alertes}[MODULE]()
+ "3 · Module financier": module_financier, "4 · Système d'alerte": module_alertes,
+ "5 · Prévision de septembre": module_septembre}[MODULE]()
